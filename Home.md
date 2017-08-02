@@ -1,1 +1,3 @@
-Welcome to the MachineLearningBlog wiki!
+# Machine Learning 
+
+Developing systems without explicit programming, but creating them by presenting a series of relations between the probable input and its corresponding output is machine learning. The formal method employed in creating such systems involves using state-of-art algorithms like neural networks and classification algorithms which receives the data-set as input and constructs a hypothesis based on the presented training data-set. The future of machine learning involves substituting human work force and reducing the code-lines for development drastically. 
